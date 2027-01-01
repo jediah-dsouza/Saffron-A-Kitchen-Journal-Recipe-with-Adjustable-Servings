@@ -1,4 +1,4 @@
-# Saffron — A-Kitchen-Journal-Recipe-with-Adjustable-Servings
+# Saffron — A-Kitchen Journal Recipe with Adjustable Servings
 
 A small, dependency-free recipe page with a keyboard-friendly serving stepper. Ingredient amounts scale from a two-serving base recipe and the new yield is announced to screen readers.
 
