@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f0e6" />
+    <meta name="description" content="A bright, buttery lemon orzo recipe. Set your servings and every ingredient adjusts with you." />
+    <title>Lemon &amp; brown-butter orzo — Saffron</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" type="image/png" href="/assets/saffron-mark.png" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  
+  <body>
+    <a class="skip-link" href="#recipe">Skip to the recipe</a>
+    <div class="page-shell" id="top">
+      <header class="masthead" aria-label="Saffron kitchen journal">
+        <a class="brand" href="#top" aria-label="Saffron, home">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="3.5" fill="currentColor" />
+            <ellipse cx="20" cy="9.5" rx="3.1" ry="6.2" fill="currentColor" />
+            <ellipse cx="20" cy="30.5" rx="3.1" ry="6.2" fill="currentColor" />
+            <ellipse cx="9.5" cy="20" rx="6.2" ry="3.1" fill="currentColor" />
+            <ellipse cx="30.5" cy="20" rx="6.2" ry="3.1" fill="currentColor" />
+          </svg>
+          <span>Saffron</span>
+        </a>
+        <p class="masthead__note">A kitchen journal for good things</p>
+      </header>
+
+      <main>
+        <section class="feature" aria-labelledby="recipe-title">
+          <div class="feature__copy">
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> The weeknight table <span class="eyebrow__dot" aria-hidden="true">·</span> No. 04</p>
+            <h1 id="recipe-title">Lemon &amp;<br />brown-butter<br /><em>orzo.</em></h1>
+            <p class="feature__description">Tiny pasta, nutty butter, a bright squeeze of lemon. The kind of one-pan supper that makes an ordinary Tuesday feel looked after.</p>
+            <div class="recipe-facts" aria-label="Recipe details">
+              <span><span class="fact-icon" aria-hidden="true">◷</span> 10 min prep</span>
+              <span><span class="fact-icon" aria-hidden="true">↗</span> 18 min cook</span>
+              <span class="difficulty"><span aria-hidden="true">✳</span> Easygoing</span>
+            </div>
+          </div>
+          <figure class="feature__photo">
+            <img
+              src="/assets/orzo.webp"
+              alt="A bowl of lemon and brown-butter orzo with green peas, spinach, parmesan, and toasted crumbs."
+              width="1200"
+              height="800"
+              fetchpriority="high"
+            />
+            <figcaption><span class="caption-sun" aria-hidden="true">✳</span> Bright lemon. Toasty butter. One good pan.</figcaption>
+          </figure>
+        </section>
+
+        <section class="recipe" id="recipe" aria-labelledby="recipe-workspace-title">
+          <div class="recipe__bar">
+            <div class="recipe__heading">
+              <p class="eyebrow eyebrow--small">Gather, then get cooking</p>
+              <h2 id="recipe-workspace-title">The recipe</h2>
+            </div>
+            <div class="servings-control">
+              <p class="servings-control__hint" id="servings-hint">Choose from 1 to 8 servings</p>
+              <div class="servings-control__row">
+                <div class="stepper" role="group" aria-label="Adjust recipe servings" aria-describedby="servings-hint">
+                  <button class="stepper__button" id="decrease-servings" type="button" aria-label="Decrease servings" aria-disabled="false">
+                    <span aria-hidden="true">−</span>
+                  </button>
+                  <output class="servings-count" id="servings-count" aria-label="Current servings" aria-live="off">2</output>
+                  <button class="stepper__button" id="increase-servings" type="button" aria-label="Increase servings" aria-disabled="false">
+                    <span aria-hidden="true">+</span>
+                  </button>
+                </div>
+                <span class="servings-word" id="servings-word">servings</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="sr-only" id="servings-announcement" role="status" aria-live="polite" aria-atomic="true"></p>
+
+          <div class="recipe__columns">
+            <section class="ingredients" aria-labelledby="ingredients-title">
+              <div class="section-heading">
+                <span class="section-heading__index" aria-hidden="true">01</span>
+                <h3 id="ingredients-title">What you’ll need</h3>
+              </div>
+              <ul class="ingredient-list" id="ingredient-list">
+                <li class="ingredient" data-amount="180" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">180 g</span><span class="ingredient__name">Dry orzo</span>
+                </li>
+                <li class="ingredient" data-amount="30" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">30 g</span><span class="ingredient__name">Unsalted butter</span>
+                </li>
+                <li class="ingredient" data-amount="480" data-unit="ml" data-kind="mass">
+                  <span class="ingredient__amount">480 ml</span><span class="ingredient__name">Vegetable stock, warm</span>
+                </li>
+                <li class="ingredient" data-amount="100" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">100 g</span><span class="ingredient__name">Fresh or frozen peas</span>
+                </li>
+                <li class="ingredient" data-amount="60" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">60 g</span><span class="ingredient__name">Baby spinach</span>
+                </li>
+                <li class="ingredient" data-amount="1" data-unit="lemon" data-kind="count">
+                  <span class="ingredient__amount">1 lemon</span><span class="ingredient__name">Lemon, zested &amp; juiced</span>
+                </li>
+                <li class="ingredient" data-amount="35" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">35 g</span><span class="ingredient__name">Parmesan, finely grated</span>
+                </li>
+                <li class="ingredient" data-amount="30" data-unit="g" data-kind="mass">
+                  <span class="ingredient__amount">30 g</span><span class="ingredient__name">Sourdough breadcrumbs</span>
+                </li>
+                <li class="ingredient" data-amount="1" data-unit="tbsp" data-kind="count">
+                  <span class="ingredient__amount">1 tbsp</span><span class="ingredient__name">Olive oil</span>
+                </li>
+                <li class="ingredient" data-amount="0.25" data-unit="tsp" data-kind="count">
+                  <span class="ingredient__amount">¼ tsp</span><span class="ingredient__name">Flaky sea salt</span>
+                </li>
+                <li class="ingredient" data-amount="8" data-unit="leaf" data-kind="count">
+                  <span class="ingredient__amount">8 leaves</span><span class="ingredient__name">Fresh basil</span>
+                </li>
+              </ul>
+              <p class="ingredient-note"><span aria-hidden="true">✳</span> Black pepper, to finish</p>
+            </section>
+
+            <section class="method" aria-labelledby="method-title">
+              <div class="section-heading">
+                <span class="section-heading__index" aria-hidden="true">02</span>
+                <h3 id="method-title">Make it lovely</h3>
+              </div>
+              <ol class="method-list">
+                <li class="method-step">
+                  <span class="method-step__number" aria-hidden="true">1</span>
+                  <div>
+                    <h4>Start with the crunch</h4>
+                    <p>Warm the olive oil in a wide, deep pan. Add the breadcrumbs and a pinch of salt; stir for 2–3 minutes until golden and crisp. Tip onto a plate for later.</p>
+                  </div>
+                </li>
+                <li class="method-step">
+                  <span class="method-step__number" aria-hidden="true">2</span>
+                  <div>
+                    <h4>Let the butter turn nutty</h4>
+                    <p>In the same pan, melt the butter over medium heat. Swirl for a minute or two until it smells toasted and the milk solids turn hazelnut-brown. Stir in the lemon zest.</p>
+                  </div>
+                </li>
+                <li class="method-step">
+                  <span class="method-step__number" aria-hidden="true">3</span>
+                  <div>
+                    <h4>One pan, nearly done</h4>
+                    <p>Pour in the orzo and stir to coat. Add the warm stock, bring to a gentle simmer, and cook for 9–11 minutes, stirring often, until the pasta is tender and the pan is glossy.</p>
+                  </div>
+                </li>
+                <li class="method-step">
+                  <span class="method-step__number" aria-hidden="true">4</span>
+                  <div>
+                    <h4>Make it bright</h4>
+                    <p>Fold through the peas and spinach until the leaves soften. Add the lemon juice and parmesan; taste for salt. Finish with basil, black pepper, and those crisp golden crumbs.</p>
+                  </div>
+                </li>
+              </ol>
+              <p class="method-finish">Bring the pan to the table while it’s still glossy.</p>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span class="footer__mark" aria-hidden="true">✳</span>
+        <p>Cook generously. Eat together.</p>
+        <span class="footer__rule" aria-hidden="true"></span>
+        <span class="footer__name">SAFFRON KITCHEN JOURNAL</span>
+      </footer>
+    </div>
+  </body>
+</html>
